@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* --- Cabeçalho Moderno --- */
+.header {
+    background: rgb(243, 182, 16);
+    backdrop-filter: blur(10px);
+    padding: 60px 20px 40px;
+    text-align: center;
+    width: 100%;
+    border-bottom: 1px solid rgba(98, 255, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+    background-color: rgb(119, 65, 0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    opacity: 0.7;
+    font-weight: 300;
+}
+
+/* --- Navegação --- */
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    opacity: 0.6;
+}
+
+.navbar a:hover {
+    opacity: 1;
+    color: rgb(243, 182, 16);
+}
+
+/* --- Grid de Cards --- */
+.main {
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.container .card {
+    position: relative;
+    width: 320px;
+    height: 440px;
+    margin: 25px;
+    border-radius: 20px;
+    background: #004b01;
+    transition: 0.5s;
+}
+
+.container .card .box {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: #083f00;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.container .card:hover .box {
+    transform: translateY(-20px);
+    background: linear-gradient(135deg, #1eff00 0%, #15ff00 100%);
+    box-shadow: 0 20px 50px rgba(51, 255, 0, 0.3);
+}
+
+.container .card .box .content {
+    padding: 30px;
+    text-align: center;
+}
+.container .card .box .content img{
+width: 100px;
+right: 100px;
+}
+
+.container .card .box .content i {
+    font-size: 4rem;
+    color: #4facfe;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+.container .card:hover .box .content i,
+.container .card:hover .box .content h3,
+.container .card:hover .box .content p {
+    color: #fff;
+}
+
+.container .card .box .content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.container .card .box .content p {
+    font-size: 0.95rem;
+    color: #8a99b1;
+    line-height: 1.6;
+    transition: 0.5s;
+}
+
+/* Botão do Card */
+.container .card .box .content a {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #1aff00;
+    margin-top: 25px;
+    border-radius: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.container .card:hover .box .content a {
+    background: #fff;
+    color: #0072ff;
+}
+
+/* --- Rodapé --- */
+.footer {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 50px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.social-links {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background: #4facfe;
+    transform: translateY(-5px);
+}
+
+.footer p {
+    font-size: 0.85rem;
+    opacity: 0.5;
+    margin-bottom: 10px;
+}
+
+/* imagem de fundo do site */
+body{
+background-size: 99% 100%;
+background-repeat: no-repeat;
+background-attachment: fixed;
+image-rendering: auto;
+}
